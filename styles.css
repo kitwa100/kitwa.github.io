@@ -32,6 +32,15 @@ nav {
   margin-top: 1rem;
   display: flex;
   gap: 1.25rem;
+   
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 a {
