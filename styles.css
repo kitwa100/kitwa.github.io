@@ -32,7 +32,6 @@ nav {
   margin-top: 1rem;
   display: flex;
   gap: 1.25rem;
-   
   justify-content: space-between;
   align-items: center;
   background-color: #1e293b;
@@ -51,8 +50,19 @@ a {
 
 a:hover {
   text-decoration: underline;
+  color: #38bdf8;
+}
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
 }
 
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
 section {
   margin-bottom: 3rem;
 }
