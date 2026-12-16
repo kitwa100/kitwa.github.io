@@ -28,13 +28,12 @@ header {
   margin-bottom: 2.5rem;
 }
   table {
-    border-collapse: collapse; /* Merges double borders into a single line */
     width: 100%;
   }
   th, td {
     padding: 8px;            /* Adds breathing room inside cells */
     text-align: left;
-    font-size: 20px;
+    font-size: 30px;
   }
   
 nav {
