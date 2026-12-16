@@ -32,13 +32,10 @@ header {
     width: 100%;
   }
   th, td {
-    border: 1px solid black; /* Adds the border around cells */
     padding: 8px;            /* Adds breathing room inside cells */
     text-align: left;
   }
-  th {
-    background-color: #f2f2f2;
-  }
+  
 nav {
   margin-top: 1rem;
   display: flex;
