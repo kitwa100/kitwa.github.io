@@ -34,6 +34,7 @@ header {
     padding: 8px;            /* Adds breathing room inside cells */
     text-align: left;
     font-size: 50px;
+    font-family: Arial, sans-serif;
   }
   
 nav {
