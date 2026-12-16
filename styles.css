@@ -27,15 +27,6 @@ header {
   padding-bottom: 1.5rem;
   margin-bottom: 2.5rem;
 }
-  table {
-   /* width: 100%;*/
-  }
-  tr, th {
-    padding: 8px;            /* Adds breathing room inside cells */
-    text-align: left;
-    font-size: 40px;
-    font-family: Arial, sans-serif;
-  }
   
 nav {
   margin-top: 1rem;
