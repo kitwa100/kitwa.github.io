@@ -14,7 +14,7 @@
 
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  line-height: 1.6;
+  line-height: 1.9;
   background-color: var(--bg);
   color: var(--text);
   max-width: 850px;
@@ -80,8 +80,7 @@ h2 {
 }
 
 footer {
-  border-top: 1px solid var(--border);
+  border-top: 2px solid var(--border);
   padding-top: 1.5rem;
-  color: #64748b;
-  font-size: 0.9rem;
+
 }
