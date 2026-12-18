@@ -80,7 +80,7 @@ h2 {
 }
 
 footer {
-  border-top: 2px solid var(--border);
+  /*border-top: 2px solid var(--border);*/
   padding-top: 1.5rem;
 
 }
