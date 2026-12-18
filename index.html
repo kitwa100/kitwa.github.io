@@ -3,83 +3,140 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teresia K. Munyoki | Portfolio</title>
+  <title>Teresia K. Munyoki | Data & Business Analyst</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <div class="header-container">
-      <img src="7ecd7c6c-d604-419e-b27a-ecdff084068b.jpg" alt="Teresia K. Munyoki headshot" width="200" height="250">
-      <div class="header-text" style="color: #2c3e50; font-family: Arial, sans-serif; text-align: center;">
-        <h1 style="font-size: 40px; margin-bottom: 5px;">TERESIA K. MUNYOKI</h1>
-        <p style="font-size: 30px; font-style: italic; margin-top: 0;">Data &amp; Business Analyst</p>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">TKM</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#tools">Tools</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact-info">Contact</a>
       </div>
     </div>
+  </nav>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#tools">Tools</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact-info">Contact Info</a>
-    </nav>
+  <header class="hero">
+    <div class="header-container">
+      <img src="7ecd7c6c-d604-419e-b27a-ecdff084068b.jpg" alt="Teresia K. Munyoki headshot" class="profile-img">
+      <div class="header-text">
+        <h1>TERESIA K. MUNYOKI</h1>
+        <p class="subtitle">Data &amp; Business Analyst</p>
+        <p class="tagline">Turning raw operational, financial, and customer data into actionable growth and retention strategies.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact-info" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section id="about">
+    <section id="about" class="section">
       <h2>About Me</h2>
-      <p>Hi, I’m Teresia Kitwa Munyoki, a Data Analyst passionate about uncovering insights hidden within numbers. This portfolio provides a glimpse into my professional journey, skills, and projects that have shaped me into the analyst I am today.</p>
-      <p>I graduated from the University of Madras with an M.S. in IT, B.S. in DBMS, an NIIT Diploma, and an IBM Certification in Data Visualization with Python. Everything I know about data analysis — from Python to data visualization and beyond — I’ve taught myself through sheer determination and a love for learning.</p>
-      <p>Currently, I’m working overseas as a Data Analyst, where I’ve honed my skills in transforming raw data into actionable insights.</p>
-      <p>Fun fact: My unconventional background has been my greatest strength. It taught me how to approach challenges creatively and thrive in the ever-evolving world of data.</p>
-    </section>
-
-    <section id="tools">
-      <h2>Tools</h2>
-      <div class="tools-container">
-        <img src="download.png" alt="Tool 1 logo" width="150" height="150" style="margin: 0 15px 30px 0;">
-        <img src="python-logo-master-v3-TM-flattened.png" alt="Python logo" width="150" height="150" style="margin: 0 15px 30px 0;">
-        <img src="ms-excel.jpg" alt="Microsoft Excel logo" width="150" height="150" style="margin: 0 15px 30px 0;">
-        <img src="microsoft-powerpoint-2013-logo-png_seeklogo-266673.png" alt="Microsoft PowerPoint logo" width="150" height="150" style="margin: 0 15px 30px 0;">
+      <div class="about-content">
+        <p>Hi, I’m <strong>Teresia Kitwa Munyoki</strong>, a Data Analyst passionate about uncovering insights hidden within numbers. This portfolio highlights my professional journey, technical toolkit, and end-to-end analytics projects.</p>
+        <p>I hold an <strong>M.S. in IT</strong> and a <strong>B.S. in DBMS</strong> from the University of Madras, an <strong>NIIT Diploma</strong>, and an <strong>IBM Certification in Data Visualization with Python</strong>. Everything I know about data analysis — from Python to interactive visualization — I’ve honed through continuous self-learning and hands-on problem solving.</p>
+        <p>Currently working overseas as a Data Analyst, I specialize in transforming complex datasets into clear business recommendations. My unconventional background is my greatest strength, teaching me to approach analytical challenges creatively.</p>
       </div>
     </section>
 
-    <section id="projects">
+    <section id="tools" class="section">
+      <h2>Technical Toolkit</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
+          <img src="python-logo-master-v3-TM-flattened.png" alt="Python logo">
+          <span>Python (Pandas, NumPy, Plotly)</span>
+        </div>
+        <div class="tool-card">
+          <img src="download.png" alt="Database / SQL logo">
+          <span>SQL &amp; DBMS</span>
+        </div>
+        <div class="tool-card">
+          <img src="ms-excel.jpg" alt="Microsoft Excel logo">
+          <span>Microsoft Excel</span>
+        </div>
+        <div class="tool-card">
+          <img src="microsoft-powerpoint-2013-logo-png_seeklogo-266673.png" alt="Microsoft PowerPoint logo">
+          <span>Data Storytelling &amp; PPT</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
       <h2>Featured Projects</h2>
       <div class="grid">
+        
         <article class="card">
-          <h3>Financial Transactions</h3>
-          <p>This dataset tracks payment activity, spending patterns, and potential fraud. It is structured to support fraud detection, financial operations monitoring, and spending analytics.</p>
-          <img src="financial_trans.jpg" alt="Financial Transactions project preview" width="300" height="350">
-          <a href="https://github.com/kitwa100/financial-transactions" target="_blank">View Repository →</a>
+          <div class="card-img-wrapper">
+            <img src="financial_trans.jpg" alt="Financial Transactions analysis preview">
+          </div>
+          <div class="card-body">
+            <span class="tag">Fraud &amp; Risk Analytics</span>
+            <h3>Financial Transactions</h3>
+            <p>Analyzed 800+ monetary events across regions and account tiers to uncover fraud concentration, settlement bottlenecks, and high-value B2B segments.</p>
+            <ul class="highlights">
+              <li>Identified <strong>70% of fraud flags</strong> across Utilities, Entertainment, and Online Shopping.</li>
+              <li>Pinpointed <strong>$11.9M in unsettled/failed volume</strong> (~12% of throughput) for reconciliation.</li>
+            </ul>
+            <a href="https://github.com/kitwa100/financial-transactions" target="_blank" rel="noopener noreferrer" class="card-link">View Repository &amp; Notebook →</a>
+          </div>
         </article>
 
         <article class="card">
-          <h3>Telco Customer Churn</h3>
-          <p>This dataset contains customer-level records from a telecommunications company to analyze retention and predict churn. Each row represents a single customer with service usage, contract details, billing information, and a binary churn label.</p>
-          <img src="telco_cust.jpg" alt="Telco Customer Churn project preview" width="300" height="350">
-          <a href="https://github.com/kitwa100/Telco-Customer-Churn" target="_blank">View Repository →</a>
+          <div class="card-img-wrapper">
+            <img src="telco_cust.jpg" alt="Telco Customer Churn analysis preview">
+          </div>
+          <div class="card-body">
+            <span class="tag">Retention &amp; Churn Modeling</span>
+            <h3>Telco Customer Churn</h3>
+            <p>Evaluated telecom subscriber profiles, contract structures, and billing behaviors to diagnose attrition drivers and protect Monthly Recurring Revenue.</p>
+            <ul class="highlights">
+              <li>Found utility add-ons (Security/Backup) extend tenure from <strong>~25 to 45 months</strong>.</li>
+              <li>Flagged electronic checks as top churn driver (<strong>31.1%</strong>) vs. auto-pay (<strong>23.1%</strong>).</li>
+            </ul>
+            <a href="https://github.com/kitwa100/Telco-Customer-Churn" target="_blank" rel="noopener noreferrer" class="card-link">View Repository &amp; Notebook →</a>
+          </div>
         </article>
 
         <article class="card">
-          <h3>Bank Marketing Campaign</h3>
-          <p>This dataset captures the outcomes of direct marketing phone campaigns conducted by a Portuguese banking institution. The classification goal is to predict whether a client will subscribe to a term deposit to improve future campaign strategies.</p>
-          <img src="bank_mark11.jpg" alt="Bank Marketing Campaign project preview" width="300" height="350">
-          <a href="https://github.com/kitwa100/Bank-Marketing-Campaign" target="_blank">View Repository →</a>
+          <div class="card-img-wrapper">
+            <img src="bank_mark11.jpg" alt="Bank Marketing Campaign analysis preview">
+          </div>
+          <div class="card-body">
+            <span class="tag">Campaign Optimization</span>
+            <h3>Bank Marketing Campaign</h3>
+            <p>Investigated direct phone campaign outcomes for a Portuguese bank to predict term deposit subscriptions and reduce prospect outreach fatigue.</p>
+            <ul class="highlights">
+              <li>Showed warm leads convert at <strong>3.5x the rate</strong> of cold prospects (peaking at 32.1%).</li>
+              <li>Established an optimal <strong>4-call cap</strong> before conversion drops sharply.</li>
+            </ul>
+            <a href="https://github.com/kitwa100/Bank-Marketing-Campaign" target="_blank" rel="noopener noreferrer" class="card-link">View Repository &amp; Notebook →</a>
+          </div>
         </article>
+
       </div>
     </section>
   </main>
 
-  <footer id="contact-info">
-    <p style="color: red; font-family: Arial, sans-serif; font-size: 38px; text-align: center; font-weight: bold;">
-      Let's connect and work together!
-    </p>
-    <br>
-    <div style="color: #2c3e50; font-family: Arial, sans-serif; font-size: 20px; text-align: left;">
-      <p>Phone: <a href="tel:+254704240923">+254 704 240 923</a></p>
-      <p>Email: <a href="mailto:teresiakitwa100@gmail.com">teresiakitwa100@gmail.com</a></p>
-      <p>LinkedIn: <a href="https://linkedin.com" target="_blank">Add your LinkedIn URL here</a></p>
+  <footer id="contact-info" class="footer">
+    <div class="footer-container">
+      <h2>Let’s Connect and Work Together!</h2>
+      <p>Available for Data Analyst, Business Intelligence, and Operations Analytics opportunities.</p>
+      <div class="contact-links">
+        <a href="mailto:teresiakitwa100@gmail.com" class="contact-pill">✉ teresiakitwa100@gmail.com</a>
+        <a href="tel:+254704240923" class="contact-pill">📞 +254 704 240 923</a>
+        <a href="https://github.com/kitwa100" target="_blank" rel="noopener noreferrer" class="contact-pill">💻 GitHub (@kitwa100)</a>
+        <!-- Replace with your actual LinkedIn profile URL -->
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-pill">🔗 LinkedIn Profile</a>
+      </div>
+      <p class="copyright">© 2026 Teresia K. Munyoki. All rights reserved.</p>
     </div>
   </footer>
+
 </body>
 </html>
